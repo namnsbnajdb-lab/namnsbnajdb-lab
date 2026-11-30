@@ -30,9 +30,18 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="28" alt="" /> About Me
+## ⚡ The Bot, In Numbers
 
-<img align="right" width="190" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
+| <h3>1015</h3>GojoXkaguya<br/>commands | <h3>223</h3>Sung Jinwoo MD<br/>commands | <h3>16</h3>Playable games<br/>in WhatsApp | <h3>2</h3>Pairing portals<br/>+ Commands Center |
+|---|---|---|---|
+
+---
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+## 👑 About Me
 
 Hey, I'm **FAMOUS** — a WhatsApp bot developer building tools people actually use, every day. ⚡
 
@@ -46,7 +55,53 @@ I design bots that are fast, reliable, and easy to pair — from the first pairi
 
 > *“Arise, Shadow Monarch.”* 👑
 
-<br clear="right" />
+</td>
+<td width="45%" valign="top">
+
+## 🖤 Shadow Monarch Card
+
+| | |
+|---|---|
+| **Name** | FAMOUS |
+| **Class** | Shadow Monarch |
+| **Rank** | **S** 👑 |
+| **Main weapon** | GojoXkaguya — 1015 cmds |
+| **Second weapon** | Sung Jinwoo MD — 223 cmds |
+| **Guild** | DARK KNIFE TEAM |
+| **Status** | 🟢 Arising |
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding" />
+
+</td>
+</tr>
+</table>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🔥 Right Now
+
+- 🚀 Shipping **Sung Jinwoo MD** to the channel
+- 🎮 Games that play *inside* the WhatsApp card
+- 🎛️ Keeping the Commands Center at the true **1015**
+- 📢 Growing **DARK KNIFE TEAM**
+
+</td>
+<td width="50%" valign="top">
+
+## 😄 Fun Facts
+
+- ⚔️ Flappy Bird is my favourite game in the bot
+- 🎵 Every menu plays its own audio + video
+- 🕶️ I build bots to learn — every command, I know how it works
+- 👑 “Arise” is not a slogan, it's the whole vibe
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -85,30 +140,70 @@ I design bots that are fast, reliable, and easy to pair — from the first pairi
 
 ---
 
-## 🎧 Listen & Watch
+## 🏆 Hunter Rank — How I Got Here
 
-<img align="left" width="140" src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" alt="Music" />
+| Rank | Milestone |
+|---|---|
+| **E** | First WhatsApp bot — learning Baileys, Node.js, and pairing from zero |
+| **D** | GojoXkaguya takes shape — menus, games, and a real command list |
+| **C** | 1,000+ commands — the bot becomes a full system, not a toy |
+| **B** | Pairing portals + Commands Center go live on Vercel |
+| **A** | Games that play *inside* the chat card — no link, no thumbnail |
+| **S** 👑 | **Sung Jinwoo MD ships** — 223 commands, Telegram `/pair`, hardened branding |
+
+> Every rank was earned in public, in the channel, with the members watching. No shortcuts.
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🎧 Listen & Watch
 
 The same media the bot plays in WhatsApp — hear it and see it here first:
 
 <p>
   <a href="https://files.catbox.moe/wciclf.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Listen-Menu_Audio-7C3AED?style=for-the-badge&logo=applemusic&logoColor=white" alt="Listen to menu audio" /></a>
   <a href="https://files.catbox.moe/yzwxas.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Watch-Menu_Video-EF4444?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch menu video" /></a>
-  <a href="https://files.catbox.moe/a7xhb5.png"><img src="https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F_View-Bot_Image-0EA5E9?style=for-the-badge" alt="View bot image" /></a>
 </p>
 
 <audio controls src="https://files.catbox.moe/wciclf.mp3"></audio>
 
-<br clear="left" />
+<img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="140" alt="Music" />
+
+</td>
+<td width="50%" valign="top">
+
+## 📢 Connect With Me
+
+**DARK KNIFE TEAM** — my WhatsApp channel, where I share the bots with members. ⚔️
+
+<p>
+  <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><img src="https://img.shields.io/badge/Join-DARK_KNIFE_TEAM-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Join DARK KNIFE TEAM" /></a>
+  <a href="https://github.com/namnsbnajdb-lab"><img src="https://img.shields.io/badge/Follow-on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+</p>
+
+<img src="https://media.giphy.com/media/l0HlRnAWXxn0MhKLK/giphy.gif" width="120" alt="Join" />
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
   <img src="https://github-readme-stats.vercel.app/api?username=namnsbnajdb-lab&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+</td>
+<td width="50%" valign="top">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=namnsbnajdb-lab&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=namnsbnajdb-lab&theme=tokyonight&hide_border=true" alt="GitHub streak" />
@@ -132,21 +227,6 @@ The same media the bot plays in WhatsApp — hear it and see it here first:
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,ts,vercel,github,vscode&theme=dark" alt="Tech stack" />
 </p>
-
----
-
-## 📢 Connect With Me
-
-<img align="right" width="120" src="https://media.giphy.com/media/l0HlRnAWXxn0MhKLK/giphy.gif" alt="Join" />
-
-**DARK KNIFE TEAM** — my WhatsApp channel, where I share the bots with members. ⚔️
-
-<p>
-  <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><img src="https://img.shields.io/badge/Join-DARK_KNIFE_TEAM-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Join DARK KNIFE TEAM" /></a>
-  <a href="https://github.com/namnsbnajdb-lab"><img src="https://img.shields.io/badge/Follow-on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
-</p>
-
-<br clear="right" />
 
 ---
 
