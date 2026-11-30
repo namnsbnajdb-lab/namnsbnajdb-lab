@@ -1,11 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Sung%20Jinwoo%20MD&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="Sung Jinwoo MD" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=FAMOUS&fontSize=56&fontColor=ffffff&animation=fadeIn" alt="FAMOUS" />
 
 <p align="center">
   <img src="https://files.catbox.moe/a7xhb5.png" alt="Sung Jinwoo MD" width="600" />
 </p>
 
+<h1 align="center">👑 FAMOUS</h1>
+<p align="center"><b>WhatsApp Bot Developer • Shadow Monarch • DARK KNIFE TEAM</b></p>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Sung+Jinwoo+MD;WhatsApp+Bot+Developer;1015+Commands+-+GojoXkaguya;Arise%2C+Shadow+Monarch" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=FAMOUS;WhatsApp+Bot+Developer;Sung+Jinwoo+MD;Arise%2C+Shadow+Monarch" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -17,11 +20,18 @@
   <img src="https://img.shields.io/badge/Version-2.0.0-7C3AED" alt="Version 2.0.0" />
 </p>
 
+<p align="center">
+  <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><img src="https://img.shields.io/badge/Join_Channel-DARK_KNIFE_TEAM-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="Join DARK KNIFE TEAM on WhatsApp" /></a>
+  <a href="https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD"><img src="https://img.shields.io/badge/Sung_Jinwoo_MD-223_Commands-7C3AED?style=for-the-badge" alt="Sung Jinwoo MD" /></a>
+</p>
+
 ---
 
 ## 👑 About Me
 
-Hey, I'm **❥͜͡🍹𝆺𝅥⃝🤍 ⃪ͥ͢ ᷟ𝖥𝖠𝖬𝖮𝖴𝖲●꯭᪳𝆺꯭𝅥** — I build WhatsApp bots that people actually use. ⚡
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
+
+Hey, I'm **FAMOUS** — I build WhatsApp bots that people actually use. ⚡
 
 - 🤖 **WhatsApp bot developer** — Baileys, Node.js, JavaScript
 - ⚔️ Creator of **GojoXkaguya** — 1015 commands and counting
@@ -30,6 +40,8 @@ Hey, I'm **❥͜͡🍹𝆺𝅥⃝🤍 ⃪ͥ͢ ᷟ𝖥𝖠𝖬𝖮𝖴𝖲●꯭᪳�
 - 🌐 Pairing portals + Commands Center on Vercel, bots on Railway
 
 > *Arise, Shadow Monarch.* 👑
+
+<br clear="right" />
 
 ---
 
@@ -50,6 +62,22 @@ Hey, I'm **❥͜͡🍹𝆺𝅥⃝🤍 ⃪ͥ͢ ᷟ𝖥𝖠𝖬𝖮𝖴𝖲●꯭᪳�
 - Set `TELEGRAM_BOT_TOKEN` on your host to turn Telegram pairing on.
 
 </details>
+
+---
+
+## 🎧 Listen & Watch
+
+<img align="left" width="140" src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" alt="Music" />
+
+Hear the bot and see it in action — the same media the bot plays in WhatsApp:
+
+- 🎵 **Menu audio** — [▶️ Listen](https://files.catbox.moe/wciclf.mp3)
+- 🎬 **Menu video** — [▶️ Watch](https://files.catbox.moe/yzwxas.mp4)
+- 🖼️ **Bot image** — [View image](https://files.catbox.moe/a7xhb5.png)
+
+<audio controls src="https://files.catbox.moe/wciclf.mp3"></audio>
+
+<br clear="left" />
 
 ---
 
@@ -74,9 +102,15 @@ Hey, I'm **❥͜͡🍹𝆺𝅥⃝🤍 ⃪ͥ͢ ᷟ𝖥𝖠𝖬𝖮𝖴𝖲●꯭᪳�
 
 ---
 
-## 📢 Channel
+## 📢 DARK KNIFE TEAM
 
-**DARK KNIFE TEAM** — my WhatsApp channel, where I share the bots with members. ⚔️
+<img align="right" width="120" src="https://media.giphy.com/media/l0HlRnAWXxn0MhKLK/giphy.gif" alt="Join" />
+
+My WhatsApp channel, where I share the bots with members. ⚔️
+
+[![Join DARK KNIFE TEAM](https://img.shields.io/badge/Join-DARK_KNIFE_TEAM-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)](https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p)
+
+<br clear="right" />
 
 ---
 
