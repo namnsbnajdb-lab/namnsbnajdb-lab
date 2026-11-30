@@ -1,14 +1,23 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=FAMOUS&fontSize=56&fontColor=ffffff&animation=fadeIn" alt="FAMOUS" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=FAMOUS&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="FAMOUS" />
+</div>
 
-<p align="center">
-  <img src="https://files.catbox.moe/a7xhb5.png" alt="Sung Jinwoo MD" width="600" />
-</p>
+<div align="center">
+  <img src="https://files.catbox.moe/a7xhb5.png" alt="Sung Jinwoo MD" width="620" />
+</div>
 
 <h1 align="center">👑 FAMOUS</h1>
-<p align="center"><b>WhatsApp Bot Developer • Shadow Monarch • DARK KNIFE TEAM</b></p>
+<h3 align="center">WhatsApp Bot Developer &nbsp;•&nbsp; Shadow Monarch &nbsp;•&nbsp; DARK KNIFE TEAM</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=FAMOUS;WhatsApp+Bot+Developer;Sung+Jinwoo+MD;Arise%2C+Shadow+Monarch" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=Building+WhatsApp+bots+people+actually+use;Sung+Jinwoo+MD+%E2%80%94+223+commands;GojoXkaguya+%E2%80%94+1015+commands;Arise%2C+Shadow+Monarch" alt="Typing animation" />
+</p>
+
+<p align="center">
+  <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><img src="https://img.shields.io/badge/WhatsApp_Channel-Join_DARK_KNIFE_TEAM-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Join DARK KNIFE TEAM on WhatsApp" /></a>
+  <a href="https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD"><img src="https://img.shields.io/badge/Sung_Jinwoo_MD-View_Repo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Sung Jinwoo MD repo" /></a>
+  <a href="https://gojo-xkaguya-commands-center.vercel.app/"><img src="https://img.shields.io/badge/Commands_Center-Browse_Commands-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Commands Center" /></a>
+  <a href="https://gojoxkaguya-pairing.vercel.app/"><img src="https://img.shields.io/badge/Pairing_Portal-Pair_Now-111827?style=for-the-badge&logo=link&logoColor=white" alt="Pairing Portal" /></a>
 </p>
 
 <p align="center">
@@ -16,46 +25,57 @@
   <img src="https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white" alt="Node.js 20+" />
   <img src="https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/WhatsApp-Baileys-25D366?logo=whatsapp&logoColor=white" alt="Baileys WhatsApp" />
-  <img src="https://img.shields.io/badge/Vercel-Hosted-000000?logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Version-2.0.0-7C3AED" alt="Version 2.0.0" />
-</p>
-
-<p align="center">
-  <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><img src="https://img.shields.io/badge/Join_Channel-DARK_KNIFE_TEAM-25D366?logo=whatsapp&logoColor=white&style=for-the-badge" alt="Join DARK KNIFE TEAM on WhatsApp" /></a>
-  <a href="https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD"><img src="https://img.shields.io/badge/Sung_Jinwoo_MD-223_Commands-7C3AED?style=for-the-badge" alt="Sung Jinwoo MD" /></a>
+  <img src="https://img.shields.io/badge/Hosted_on-Vercel_%2B_Railway-000000?logo=vercel&logoColor=white" alt="Vercel + Railway" />
 </p>
 
 ---
 
-## 👑 About Me
+## <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="28" alt="" /> About Me
 
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
+<img align="right" width="190" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
 
-Hey, I'm **FAMOUS** — I build WhatsApp bots that people actually use. ⚡
+Hey, I'm **FAMOUS** — a WhatsApp bot developer building tools people actually use, every day. ⚡
 
-- 🤖 **WhatsApp bot developer** — Baileys, Node.js, JavaScript
-- ⚔️ Creator of **GojoXkaguya** — 1015 commands and counting
-- 🆕 Just shipped **Sung Jinwoo MD** — 223 commands, Telegram pairing
-- 📢 Running the **DARK KNIFE TEAM** WhatsApp channel
-- 🌐 Pairing portals + Commands Center on Vercel, bots on Railway
+I design bots that are fast, reliable, and easy to pair — from the first pairing code to a full menu with video, audio, and 1,000+ commands.
 
-> *Arise, Shadow Monarch.* 👑
+- 🤖 **WhatsApp bots** — Baileys, Node.js, JavaScript
+- ⚔️ **GojoXkaguya** — my main bot, 1015 commands and counting
+- 🆕 **Sung Jinwoo MD** — 223 commands, Telegram `/pair` pairing
+- 📢 **DARK KNIFE TEAM** — my WhatsApp channel, where I share the bots
+- 🌐 **Web tools** — pairing portals + Commands Center on Vercel
+
+> *“Arise, Shadow Monarch.”* 👑
 
 <br clear="right" />
 
 ---
 
+## 💼 What I Do
+
+| 🤖 Bot Development | 🌐 Web & Pairing | 📢 Community |
+|---|---|---|
+| WhatsApp bots with Baileys, menus, games, and 1,000+ commands | Pairing portals and command browsers on Vercel | DARK KNIFE TEAM channel — bots, updates, and releases |
+| Telegram pairing, auto-follow, and premium command design | Clean, fast, mobile-first pages | Sharing builds with members, not selling source |
+
+---
+
 ## ✨ Featured Projects
+
+<p align="center">
+  <a href="https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=namnsbnajdb-lab&repo=Sung-Jinwoo-MD&theme=tokyonight&hide_border=true" alt="Sung Jinwoo MD repo card" />
+  </a>
+</p>
 
 | Project | What it is | Link |
 |---|---|---|
-| **⚔️ Sung Jinwoo MD** | WhatsApp bot — 223 commands, Telegram `/pair` pairing, menu video + audio | [Sung-Jinwoo-MD](https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD) |
+| **⚔️ Sung Jinwoo MD** | WhatsApp bot — 223 commands, Telegram `/pair` pairing, menu video + audio | [View repo →](https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD) |
 | **🌌 GojoXkaguya** | My main WhatsApp bot — 1015 commands *(private repo)* | `namnsbnajdb-lab/GojoXkaguya` |
-| **🎛️ Commands Center** | Browse every GojoXkaguya command on the web | [Commands Center site](https://gojo-xkaguya-commands-center.vercel.app/) |
-| **🔗 Pairing Portal** | Pair your WhatsApp number with GojoXkaguya | [Pairing portal](https://gojoxkaguya-pairing.vercel.app/) |
+| **🎛️ Commands Center** | Browse every GojoXkaguya command on the web | [Open site →](https://gojo-xkaguya-commands-center.vercel.app/) |
+| **🔗 Pairing Portal** | Pair your WhatsApp number with GojoXkaguya | [Pair now →](https://gojoxkaguya-pairing.vercel.app/) |
 
 <details>
-<summary>📲 How pairing works</summary>
+<summary><b>📲 How pairing works</b></summary>
 
 - **WhatsApp:** start the bot, take the pairing code from the console, enter it in WhatsApp → Linked Devices → Link with phone number.
 - **Telegram (Sung Jinwoo MD):** message the Telegram bot with `/pair <number>` and get a code back — valid ~2.5 minutes.
@@ -69,11 +89,13 @@ Hey, I'm **FAMOUS** — I build WhatsApp bots that people actually use. ⚡
 
 <img align="left" width="140" src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" alt="Music" />
 
-Hear the bot and see it in action — the same media the bot plays in WhatsApp:
+The same media the bot plays in WhatsApp — hear it and see it here first:
 
-- 🎵 **Menu audio** — [▶️ Listen](https://files.catbox.moe/wciclf.mp3)
-- 🎬 **Menu video** — [▶️ Watch](https://files.catbox.moe/yzwxas.mp4)
-- 🖼️ **Bot image** — [View image](https://files.catbox.moe/a7xhb5.png)
+<p>
+  <a href="https://files.catbox.moe/wciclf.mp3"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Listen-Menu_Audio-7C3AED?style=for-the-badge&logo=applemusic&logoColor=white" alt="Listen to menu audio" /></a>
+  <a href="https://files.catbox.moe/yzwxas.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Watch-Menu_Video-EF4444?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch menu video" /></a>
+  <a href="https://files.catbox.moe/a7xhb5.png"><img src="https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F_View-Bot_Image-0EA5E9?style=for-the-badge" alt="View bot image" /></a>
+</p>
 
 <audio controls src="https://files.catbox.moe/wciclf.mp3"></audio>
 
@@ -84,12 +106,12 @@ Hear the bot and see it in action — the same media the bot plays in WhatsApp:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=namnsbnajdb-lab&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=namnsbnajdb-lab&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=namnsbnajdb-lab&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=namnsbnajdb-lab&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=namnsbnajdb-lab&theme=radical&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=namnsbnajdb-lab&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -97,23 +119,39 @@ Hear the bot and see it in action — the same media the bot plays in WhatsApp:
 ## 🛠️ Tech Stack
 
 <p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Railway-0B0D0F?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,ts,vercel,github,vscode&theme=dark" alt="Tech stack" />
 </p>
 
 ---
 
-## 📢 DARK KNIFE TEAM
+## 📢 Connect With Me
 
 <img align="right" width="120" src="https://media.giphy.com/media/l0HlRnAWXxn0MhKLK/giphy.gif" alt="Join" />
 
-My WhatsApp channel, where I share the bots with members. ⚔️
+**DARK KNIFE TEAM** — my WhatsApp channel, where I share the bots with members. ⚔️
 
-[![Join DARK KNIFE TEAM](https://img.shields.io/badge/Join-DARK_KNIFE_TEAM-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)](https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p)
+<p>
+  <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><img src="https://img.shields.io/badge/Join-DARK_KNIFE_TEAM-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Join DARK KNIFE TEAM" /></a>
+  <a href="https://github.com/namnsbnajdb-lab"><img src="https://img.shields.io/badge/Follow-on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+</p>
 
 <br clear="right" />
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="" />
+</div>
 
-<p align="center">Thanks for visiting! ⭐ Star <a href="https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD">Sung Jinwoo MD</a> if you like it.</p>
+<p align="center">Thanks for visiting! ⭐ Star <a href="https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD"><b>Sung Jinwoo MD</b></a> if you like it.</p>
