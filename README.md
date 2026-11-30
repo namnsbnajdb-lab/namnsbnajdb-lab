@@ -28,6 +28,10 @@
   <img src="https://img.shields.io/badge/Hosted_on-Vercel_%2B_Railway-000000?logo=vercel&logoColor=white" alt="Vercel + Railway" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/background-skyline.jpg" width="100%" alt="City skyline at sunset" />
+</p>
+
 ---
 
 ## ⚡ The Bot, In Numbers
@@ -70,7 +74,7 @@ I design bots that are fast, reliable, and easy to pair — from the first pairi
 | **Guild** | DARK KNIFE TEAM |
 | **Status** | 🟢 Arising |
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding" />
+<img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/highlighted-neon.jpg" width="100%" alt="FAMOUS — highlighted" />
 
 </td>
 </tr>
@@ -122,6 +126,12 @@ I design bots that are fast, reliable, and easy to pair — from the first pairi
   </a>
 </p>
 
+<p align="center">
+  <a href="https://gojoxkaguya-mini.vercel.app/">
+    <img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/mini-pairing-2.jpg" width="620" alt="Gojo X Kaguya Mini Pairing Portal" />
+  </a>
+</p>
+
 | Project | What it is | Link |
 |---|---|---|
 | **⚔️ Sung Jinwoo MD** | WhatsApp bot — 223 commands, Telegram `/pair` pairing, menu video + audio | [View repo →](https://github.com/namnsbnajdb-lab/Sung-Jinwoo-MD) |
@@ -137,6 +147,111 @@ I design bots that are fast, reliable, and easy to pair — from the first pairi
 - Set `TELEGRAM_BOT_TOKEN` on your host to turn Telegram pairing on.
 
 </details>
+
+---
+
+## 🚀 My Projects — Highlighted
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 👨‍💻 Dev Portfolio
+<a href="https://dev-portfolio-beta-vert.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/dev-portfolio.jpg" width="100%" alt="Developer Portfolio" /></a>
+
+My developer portfolio — who I am, what I build, and where to find it.
+
+[![Open Portfolio](https://img.shields.io/badge/Open-Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://dev-portfolio-beta-vert.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎵 Music Vault
+Your music, vaulted — listen, explore, and enjoy.
+
+[![Open Music Vault](https://img.shields.io/badge/Open-Music_Vault-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://music-vault-pro-blue.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎧 Music Vault — Advanced
+<a href="https://music-vault-x-advanced.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/music-vault-advanced.jpg" width="100%" alt="Music Vault X — Advanced" /></a>
+
+Music Vault, leveled up — the advanced edition, with more in it.
+
+[![Open Advanced](https://img.shields.io/badge/Open-Advanced-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://music-vault-x-advanced.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📺 Study Tube
+<a href="https://study-tub-e.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/study-tube.jpg" width="100%" alt="StudyTube" /></a>
+
+Helpful for study — learning without the distractions.
+
+[![Open Study Tube](https://img.shields.io/badge/Open-Study_Tube-EF4444?style=for-the-badge&logo=youtube&logoColor=white)](https://study-tub-e.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ▶️ Open Tube
+<a href="https://open-tube-beta.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/open-tube.jpg" width="100%" alt="OpenTube" /></a>
+
+Open-source YouTube, Vanced-style — no sign-up / sign-in, auto-download with viewing, playlists, mini player, and custom feeds & categories.
+
+[![Open Open Tube](https://img.shields.io/badge/Open-Open_Tube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://open-tube-beta.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧰 All-in-One WhatsApp Portal
+<a href="https://all-tools.kesug.com/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/all-in-one-portal.jpg" width="100%" alt="All-in-One Portal" /></a>
+
+Every WhatsApp tool in one place — the all-in-one portal.
+
+[![Open Portal](https://img.shields.io/badge/Open-All_in_One-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://all-tools.kesug.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔗 WhatsApp Bot — Pairing
+<a href="https://gojoxkaguya-pairing.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/pairing-portal.jpg" width="100%" alt="Gojo X Kaguya Bot Pairing Portal" /></a>
+
+Pair your number with GojoXkaguya, the fast way.
+
+[![Pair Now](https://img.shields.io/badge/Pair_Now-Go-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://gojoxkaguya-pairing.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔗 WhatsApp Bot — Mini Pairing
+<a href="https://gojoxkaguya-mini.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/mini-pairing.jpg" width="100%" alt="Gojo X Kaguya Mini Pairing Portal" /></a>
+
+GojoXkaguya Mini — the second pairing portal.
+
+[![Pair Now](https://img.shields.io/badge/Pair_Now-Mini-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://gojoxkaguya-mini.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" colspan="2">
+
+### 🎛️ Bot Commands Center
+<a href="https://gojo-xkaguya-commands-center.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/commands-center.jpg" width="100%" alt="Gojo X Kaguya Commands Center" /></a>
+
+Browse every GojoXkaguya command on the web — the true **1015**.
+
+[![Browse Commands](https://img.shields.io/badge/Browse-1015_Commands-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://gojo-xkaguya-commands-center.vercel.app/)
+
+</td>
+</tr>
+</table>
 
 ---
 
