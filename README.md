@@ -285,22 +285,6 @@ The same media the bot plays in WhatsApp — hear it and see it here first:
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=namnsbnajdb-lab&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=namnsbnajdb-lab&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=namnsbnajdb-lab&theme=tokyonight&hide_border=true" alt="GitHub streak" width="100%" />
-</p>
-
----
-
 ## 🛠️ Tech Stack
 
 <p align="center">
