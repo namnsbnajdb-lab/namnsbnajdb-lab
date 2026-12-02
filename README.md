@@ -146,6 +146,8 @@ My developer portfolio — who I am, what I build, and where to find it.
 
 ### 🎵 Music Vault
 
+<a href="https://music-vault-pro-blue.vercel.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/music-vault.jpg" width="100%" alt="Music Vault Pro" /></a>
+
 Your music, vaulted — listen, explore, and enjoy.
 
 <p align="center">
@@ -198,6 +200,18 @@ Every WhatsApp tool in one place — the all-in-one portal.
 
 <p align="center">
   <a href="https://all-tools.kesug.com/"><img src="https://img.shields.io/badge/Open-All_in_One-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Open All-in-One Portal" /></a>
+</p>
+
+---
+
+### 🧰 Toolkit Giveaway
+
+<a href="https://toolkit-giveaway.netlify.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/toolkit-giveaway.jpg" width="100%" alt="Toolkit Giveaway" /></a>
+
+Premium tools for free — instant access, safe and secure, lifetime access.
+
+<p align="center">
+  <a href="https://toolkit-giveaway.netlify.app/"><img src="https://img.shields.io/badge/Open-Toolkit_Giveaway-EF4444?style=for-the-badge&logo=netlify&logoColor=white" alt="Open Toolkit Giveaway" /></a>
 </p>
 
 ---
