@@ -7,7 +7,7 @@
 <h3 align="center">ʙᴏᴛ ᴅᴇᴠᴇʟᴏᴘᴇʀ | ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴇʀ | ᴄᴏᴅᴇʀ | ɪɴɴᴏᴠᴀᴛᴏʀ 😊</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=Building+bots+%26+apps+people+actually+use;GojoXkaguya+%E2%80%94+1%2C378%2B+commands+%F0%9F%92%A5;Super+Chat+%E2%80%94+AI+characters%2C+live+voice;DP+Vault+%E2%80%94+YT+Music+Clone;Arise%2C+Shadow+Monarch" alt="Typing animation" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=Building+bots+%26+apps+people+actually+use;GojoXkaguya+%E2%80%94+1%2C408%2B+commands+%F0%9F%92%A5;Super+Chat+%E2%80%94+AI+characters%2C+live+voice;DP+Vault+%E2%80%94+YT+Music+Clone;Arise%2C+Shadow+Monarch" alt="Typing animation" width="100%" />
 </p>
 
 <p align="center">
@@ -22,9 +22,9 @@
 
 ## 👁 ᴀʙᴏᴜᴛ ᴍᴇ ✅
 
-ɪ'ᴍ **ꜰᴀᴍᴏᴜꜱ**, ᴀ ʙᴏᴛ ᴀɴᴅ ᴡᴇʙ ᴀᴘᴘ ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴀɴᴅ ᴛʜᴇ ꜰᴏᴜɴᴅᴇʀ ᴏꜰ **ᴅᴀʀᴋ ᴋɴɪꜰᴇ ᴛᴇᴀᴍ**. ɪ ʙᴜɪʟᴅ ᴘʀᴏᴅᴜᴄᴛꜱ ᴘᴇᴏᴘʟᴇ ᴀᴄᴛᴜᴀʟʟʏ ᴜꜱᴇ ᴇᴠᴇʀʏ ᴅᴀʏ — ꜰʀᴏᴍ **ɢᴏᴊᴏxᴋᴀɢᴜʏᴀ**, ᴍʏ ᴍᴀɪɴ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ ᴡɪᴛʜ **1,378+ ᴄᴏᴍᴍᴀɴᴅꜱ** 💥, ᴛᴏ **ꜱᴜᴘᴇʀ ᴄʜᴀᴛ**, ᴀ ꜰᴜʟʟ ᴄʜᴀᴛ ᴘʟᴀᴛꜰᴏʀᴍ ᴡɪᴛʜ ᴀɪ ᴄʜᴀʀᴀᴄᴛᴇʀꜱ ᴀɴᴅ ʟɪᴠᴇ ᴠᴏɪᴄᴇ ᴄᴀʟʟꜱ. ᴍʏ ᴘᴀꜱꜱɪᴏɴ ꜰᴏʀ ᴄᴏᴅɪɴɢ ꜰᴜᴇʟꜱ ᴍʏ ᴍɪꜱꜱɪᴏɴ: ꜱʜɪᴘ ꜰᴀꜱᴛ, ᴋᴇᴇᴘ ɪᴛ ʀᴇʟɪᴀʙʟᴇ, ᴀɴᴅ ᴍᴀᴋᴇ ɪᴛ ʟᴏᴏᴋ ᴘʀᴇᴍɪᴜᴍ.
+ɪ'ᴍ **ꜰᴀᴍᴏᴜꜱ**, ᴀ ʙᴏᴛ ᴀɴᴅ ᴡᴇʙ ᴀᴘᴘ ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴀɴᴅ ᴛʜᴇ ꜰᴏᴜɴᴅᴇʀ ᴏꜰ **ᴅᴀʀᴋ ᴋɴɪꜰᴇ ᴛᴇᴀᴍ**. ɪ ʙᴜɪʟᴅ ᴘʀᴏᴅᴜᴄᴛꜱ ᴘᴇᴏᴘʟᴇ ᴀᴄᴛᴜᴀʟʟʏ ᴜꜱᴇ ᴇᴠᴇʀʏ ᴅᴀʏ — ꜰʀᴏᴍ **ɢᴏᴊᴏxᴋᴀɢᴜʏᴀ**, ᴍʏ ᴍᴀɪɴ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ ᴡɪᴛʜ **1,408+ ᴄᴏᴍᴍᴀɴᴅꜱ** 💥, ᴛᴏ **ꜱᴜᴘᴇʀ ᴄʜᴀᴛ**, ᴀ ꜰᴜʟʟ ᴄʜᴀᴛ ᴘʟᴀᴛꜰᴏʀᴍ ᴡɪᴛʜ ᴀɪ ᴄʜᴀʀᴀᴄᴛᴇʀꜱ ᴀɴᴅ ʟɪᴠᴇ ᴠᴏɪᴄᴇ ᴄᴀʟʟꜱ. ᴍʏ ᴘᴀꜱꜱɪᴏɴ ꜰᴏʀ ᴄᴏᴅɪɴɢ ꜰᴜᴇʟꜱ ᴍʏ ᴍɪꜱꜱɪᴏɴ: ꜱʜɪᴘ ꜰᴀꜱᴛ, ᴋᴇᴇᴘ ɪᴛ ʀᴇʟɪᴀʙʟᴇ, ᴀɴᴅ ᴍᴀᴋᴇ ɪᴛ ʟᴏᴏᴋ ᴘʀᴇᴍɪᴜᴍ.
 
-- 🤖 **ɢᴏᴊᴏxᴋᴀɢᴜʏᴀ** — ᴍᴀɪɴ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ, **1,378+ ᴄᴏᴍᴍᴀɴᴅꜱ**, ɢᴀᴍᴇꜱ ɪɴꜱɪᴅᴇ ᴛʜᴇ ᴄʜᴀᴛ, ᴘᴀɪʀɪɴɢ ᴘᴏʀᴛᴀʟꜱ + ᴄᴏᴍᴍᴀɴᴅꜱ ᴄᴇɴᴛᴇʀ
+- 🤖 **ɢᴏᴊᴏxᴋᴀɢᴜʏᴀ** — ᴍᴀɪɴ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ, **1,408+ ᴄᴏᴍᴍᴀɴᴅꜱ**, ɢᴀᴍᴇꜱ ɪɴꜱɪᴅᴇ ᴛʜᴇ ᴄʜᴀᴛ, ᴘᴀɪʀɪɴɢ ᴘᴏʀᴛᴀʟꜱ + ᴄᴏᴍᴍᴀɴᴅꜱ ᴄᴇɴᴛᴇʀ
 - 💬 **ꜱᴜᴘᴇʀ ᴄʜᴀᴛ** — ᴄʜᴀᴛ, ꜱᴛᴏʀɪᴇꜱ, ʀᴇᴇʟꜱ, ᴀɪ ᴄʜᴀʀᴀᴄᴛᴇʀꜱ ᴡɪᴛʜ ʟɪᴠᴇ ᴠᴏɪᴄᴇ ᴄᴀʟʟꜱ
 - 🖼️ **ᴅᴘ ᴠᴀᴜʟᴛ** — 800+ ᴡᴀʟʟᴘᴀᴘᴇʀꜱ & ᴅᴘꜱ, ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴀᴘɪ
 - 🎵 **ʏᴛ ᴍᴜꜱɪᴄ ᴄʟᴏɴᴇ** — ᴘʟᴀʏʟɪꜱᴛꜱ, ʟɪʙʀᴀʀʏ, ʟᴏᴄᴋ-ꜱᴄʀᴇᴇɴ ᴄᴏɴᴛʀᴏʟꜱ
@@ -37,7 +37,7 @@
 ### 🚨 ꜰᴇᴀᴛᴜʀᴇᴅ ᴘʀᴏᴊᴇᴄᴛꜱ 🔍
 
 <p align="center">
-  <a href="https://gojo-xkaguya-commands-center.vercel.app/"><img src="https://img.shields.io/badge/GojoXkaguya-1%2C378%2B_Commands-7C3AED?style=flat-square&logo=whatsapp&logoColor=white" alt="GojoXkaguya" /></a>
+  <a href="https://gojo-xkaguya-commands-center.vercel.app/"><img src="https://img.shields.io/badge/GojoXkaguya-1%2C408%2B_Commands-7C3AED?style=flat-square&logo=whatsapp&logoColor=white" alt="GojoXkaguya" /></a>
   <a href="https://super-chat-rosy.vercel.app/"><img src="https://img.shields.io/badge/Super_Chat-AI_Voice_Calls-EC4899?style=flat-square&logo=vercel&logoColor=white" alt="Super Chat" /></a>
   <a href="https://dp-vault-eight.vercel.app"><img src="https://img.shields.io/badge/DP_Vault-800%2B_Wallpapers-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="DP Vault" /></a>
   <a href="https://yt-music-clone-opal.vercel.app"><img src="https://img.shields.io/badge/YT_Music_Clone-Player-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YT Music Clone" /></a>
@@ -45,11 +45,11 @@
 
 | Project | What it is | Link |
 |---|---|---|
-| ⚔️ **GojoXkaguya** | Main WhatsApp bot — **1,378+ commands** 💥, games, menus, downloader, pairing portals | [Commands Center](https://gojo-xkaguya-commands-center.vercel.app/) · [Pairing](https://gojoxkaguya-pairing.vercel.app/) |
+| ⚔️ **GojoXkaguya** | Main WhatsApp bot — **1,408+ commands** 💥, games, menus, downloader, pairing portals | [Commands Center](https://gojo-xkaguya-commands-center.vercel.app/) · [Pairing](https://gojoxkaguya-pairing.vercel.app/) |
 | 💬 **Super Chat** | Chat platform — stories, reels, vault tools, study world, AI characters with live voice calls | [Open app](https://super-chat-rosy.vercel.app/) |
 | 🖼️ **DP Vault** | Wallpaper & DP gallery — 800+ images, themed, developer API | [Open site](https://dp-vault-eight.vercel.app) |
 | 🎵 **YT Music Clone** | YouTube Music-style player — playlists, library, lock-screen controls | [Open player](https://yt-music-clone-opal.vercel.app) |
-| 🎛️ **Commands Center** | Browse every GojoXkaguya command on the web | [Browse 1,378+](https://gojo-xkaguya-commands-center.vercel.app/) |
+| 🎛️ **Commands Center** | Browse every GojoXkaguya command on the web | [Browse 1,408+](https://gojo-xkaguya-commands-center.vercel.app/) |
 | 👨‍💻 **Dev Portfolio** | Who I am, what I build, and where to find it | [Open portfolio](https://dev-portfolio-beta-vert.vercel.app/) |
 | 🎵 **Music Vault** | Your music, vaulted — listen, explore, and enjoy | [Open site](https://music-vault-pro-blue.vercel.app/) |
 | 🎧 **Music Vault — Advanced** | Synced lyrics, downloads — the advanced edition | [Open site](https://music-vault-x-advanced.vercel.app/) |
@@ -78,7 +78,7 @@ async function startGojoXkaguya() {
 
     if (text === '.menu') {
       await sock.sendMessage(msg.key.remoteJid, {
-        text: '⚔️ GojoXkaguya — 1,378+ commands loaded 💥'
+        text: '⚔️ GojoXkaguya — 1,408+ commands loaded 💥'
       });
     }
   });
@@ -173,4 +173,4 @@ startGojoXkaguya();
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="" />
 </div>
 
-<p align="center">Thanks for visiting! ⚔️ Join <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><b>DARK KNIFE TEAM</b></a> and pair <b>GojoXkaguya — 1,378+ commands</b> 💥</p>
+<p align="center">Thanks for visiting! ⚔️ Join <a href="https://whatsapp.com/channel/0029VbD12tM4tRrsZRGbyF3p"><b>DARK KNIFE TEAM</b></a> and pair <b>GojoXkaguya — 1,408+ commands</b> 💥</p>
