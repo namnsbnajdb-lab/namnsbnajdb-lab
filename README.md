@@ -100,6 +100,14 @@ Chat, stories, reels, vault tools, study world — and AI characters you can act
   <a href="https://dp-vault-eight.vercel.app"><img src="https://img.shields.io/badge/Open-DP_Vault-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="DP Vault" /></a>
 </p>
 
+<a href="https://premium-webtoapk.vercel.app"><img src="https://premium-webtoapk.vercel.app/icons/og-image.png" alt="Premium WebToAPK — Website to Android App" width="100%" /></a>
+
+Turn any website into a real signed Android APK — your own icon, package name, instant download. 👑
+
+<p align="center">
+  <a href="https://premium-webtoapk.vercel.app"><img src="https://img.shields.io/badge/Open-Premium_WebToAPK-F59E0B?style=for-the-badge&logo=vercel&logoColor=white" alt="Premium WebToAPK" /></a>
+</p>
+
 ---
 
 ## 🚀 ᴍʏ ᴘʀᴏᴊᴇᴄᴛꜱ — ʜɪɢʜʟɪɢʜᴛᴇᴅ ✨
