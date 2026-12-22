@@ -11,7 +11,7 @@
 <h3 align="center">ʙᴏᴛ ᴅᴇᴠᴇʟᴏᴘᴇʀ | ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴇʀ | ᴄᴏᴅᴇʀ | ɪɴɴᴏᴠᴀᴛᴏʀ 😊</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=EC4899&center=true&vCenter=true&width=640&lines=Building+bots+%26+apps+people+actually+use+%E2%9A%A1;GojoXkaguya+%E2%80%94+1%2C408%2B+commands+%F0%9F%92%A5;Super+Chat+%E2%80%94+AI+characters%2C+live+voice+%F0%9F%8E%99%EF%B8%8F;DP+Vault+%E2%80%94+YT+Music+Clone+%F0%9F%8E%B5;Arise%2C+Shadow+Monarch+%F0%9F%91%91" alt="Typing animation" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=EC4899&center=true&vCenter=true&width=640&lines=Building+bots+%26+apps+people+actually+use+%E2%9A%A1;GojoXkaguya+%E2%80%94+1%2C408%2B+commands+%F0%9F%92%A5;Super+Chat+%E2%80%94+AI+characters%2C+live+voice+%F0%9F%8E%99%EF%B8%8F;DP+Vault+%E2%80%94+800%2B+wallpapers+%F0%9F%96%BC%EF%B8%8F;Arise%2C+Shadow+Monarch+%F0%9F%91%91" alt="Typing animation" width="100%" />
 </p>
 
 <p align="center">
@@ -36,9 +36,9 @@
 
 ## ⚡ ɪɴ ɴᴜᴍʙᴇʀꜱ 💥
 
-| <h3>1,408+</h3>GojoXkaguya<br/>commands 💥 | <h3>10+</h3>Live web apps<br/>on Vercel 🚀 |
+| **1,408+**<br/>GojoXkaguya commands 💥 | **10+**<br/>Live web apps on Vercel 🚀 |
 |---|---|
-| <h3>800+</h3>DP Vault<br/>wallpapers 🖼️ | <h3>1,000+</h3>DARK KNIFE TEAM<br/>channel members 📢 |
+| **800+**<br/>DP Vault wallpapers 🖼️ | **1,000+**<br/>DARK KNIFE TEAM channel members 📢 |
 
 ---
 
@@ -49,7 +49,6 @@
 - 🤖 **ɢᴏᴊᴏxᴋᴀɢᴜʏᴀ** — ᴍᴀɪɴ ᴡʜᴀᴛꜱᴀᴘᴘ ʙᴏᴛ, **1,408+ ᴄᴏᴍᴍᴀɴᴅꜱ**, ɢᴀᴍᴇꜱ ɪɴꜱɪᴅᴇ ᴛʜᴇ ᴄʜᴀᴛ, ᴘᴀɪʀɪɴɢ ᴘᴏʀᴛᴀʟꜱ + ᴄᴏᴍᴍᴀɴᴅꜱ ᴄᴇɴᴛᴇʀ
 - 💬 **ꜱᴜᴘᴇʀ ᴄʜᴀᴛ** — ᴄʜᴀᴛ, ꜱᴛᴏʀɪᴇꜱ, ʀᴇᴇʟꜱ, ᴀɪ ᴄʜᴀʀᴀᴄᴛᴇʀꜱ ᴡɪᴛʜ ʟɪᴠᴇ ᴠᴏɪᴄᴇ ᴄᴀʟʟꜱ
 - 🖼️ **ᴅᴘ ᴠᴀᴜʟᴛ** — 800+ ᴡᴀʟʟᴘᴀᴘᴇʀꜱ & ᴅᴘꜱ, ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴀᴘɪ
-- 🎵 **ʏᴛ ᴍᴜꜱɪᴄ ᴄʟᴏɴᴇ** — ᴘʟᴀʏʟɪꜱᴛꜱ, ʟɪʙʀᴀʀʏ, ʟᴏᴄᴋ-ꜱᴄʀᴇᴇɴ ᴄᴏɴᴛʀᴏʟꜱ
 - 📢 **ᴅᴀʀᴋ ᴋɴɪꜰᴇ ᴛᴇᴀᴍ** — 1,000+ ᴍᴇᴍʙᴇʀ ᴡʜᴀᴛꜱᴀᴘᴘ ᴄʜᴀɴɴᴇʟ, ᴡʜᴇʀᴇ ᴇᴠᴇʀʏᴛʜɪɴɢ ʟᴀᴜɴᴄʜᴇꜱ ꜰɪʀꜱᴛ
 
 > *“Arise, Shadow Monarch.”* 👑
@@ -93,20 +92,12 @@ Chat, stories, reels, vault tools, study world — and AI characters you can act
   <a href="https://super-chat-rosy.vercel.app/"><img src="https://img.shields.io/badge/Open-Super_Chat-EC4899?style=for-the-badge&logo=vercel&logoColor=white" alt="Super Chat" /></a>
 </p>
 
-<a href="https://dp-vault-eight.vercel.app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0EA5E9,100:7C3AED&height=110&section=header&text=%F0%9F%96%BC%EF%B8%8F%20DP%20Vault&fontSize=34&fontColor=ffffff&animation=fadeIn" alt="DP Vault" width="100%" /></a>
+<a href="https://dp-vault-eight.vercel.app"><img src="assets/dp-vault.jpg" alt="DP Vault — Premium Collection Hub" width="100%" /></a>
 
 800+ wallpapers & DPs in themed galleries, per-image download, developer API.
 
 <p align="center">
   <a href="https://dp-vault-eight.vercel.app"><img src="https://img.shields.io/badge/Open-DP_Vault-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="DP Vault" /></a>
-</p>
-
-<a href="https://yt-music-clone-opal.vercel.app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0000,100:7C3AED&height=110&section=header&text=%F0%9F%8E%B5%20YT%20Music%20Clone&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="YT Music Clone" width="100%" /></a>
-
-YouTube Music-style player — playlists, liked songs, library, lock-screen controls.
-
-<p align="center">
-  <a href="https://yt-music-clone-opal.vercel.app"><img src="https://img.shields.io/badge/Open-Player-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YT Music Clone" /></a>
 </p>
 
 ---
@@ -292,7 +283,7 @@ startGojoXkaguya();
 | **C** | 1,000+ commands — a full system, not a toy |
 | **B** | Pairing portals + Commands Center go live on Vercel |
 | **A** | Games that play *inside* the chat card |
-| **S** 👑 | **Super Chat ships** — AI characters with live voice calls, DP Vault & YT Music launch |
+| **S** 👑 | **Super Chat ships** — AI characters with live voice calls, DP Vault launch |
 
 > Every rank was earned in public, in the channel, with the members watching. No shortcuts.
 
