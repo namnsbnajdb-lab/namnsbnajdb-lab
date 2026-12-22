@@ -84,7 +84,7 @@ My main WhatsApp bot — **1,408+ commands**, games inside the chat, menus with 
   <a href="https://gojoxkaguya-pairing.vercel.app/"><img src="https://img.shields.io/badge/Pair_Now-Go-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Pair now" /></a>
 </p>
 
-<a href="https://super-chat-rosy.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:EC4899,100:F59E0B&height=110&section=header&text=%F0%9F%92%AC%20Super%20Chat&fontSize=34&fontColor=ffffff&animation=fadeIn" alt="Super Chat" width="100%" /></a>
+<a href="https://super-chat-rosy.vercel.app/"><img src="assets/super-chat.jpg" alt="Super Chat — The Ultimate Chat Web App" width="100%" /></a>
 
 Chat, stories, reels, vault tools, study world — and AI characters you can actually **voice-call** 🎙️
 
@@ -178,7 +178,7 @@ Every WhatsApp tool in one place — the all-in-one portal.
 
 ### 🧰 Toolkit Giveaway
 
-<a href="https://toolkit-giveaway.netlify.app/"><img src="https://raw.githubusercontent.com/namnsbnajdb-lab/namnsbnajdb-lab/main/assets/toolkit-giveaway.jpg" width="100%" alt="Toolkit Giveaway" /></a>
+<a href="https://toolkit-giveaway.netlify.app/"><img src="assets/toolkit-giveaway.jpg" width="100%" alt="Toolkit Giveaway" /></a>
 
 Premium tools for free — instant access, safe and secure, lifetime access.
 
